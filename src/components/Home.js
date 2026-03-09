@@ -1,16 +1,14 @@
-import { Link } from "react-router-dom";
 import "./Home.css";
 
 function Home() {
   return (
     <>
-       
       <div
         id="demo"
         className="carousel slide carousel-fade"
         data-bs-ride="carousel"
-        data-bs-interval="2000">
-
+        data-bs-interval="2000"
+      >
         <div className="carousel-indicators">
           <button type="button" data-bs-target="#demo" data-bs-slide-to="0" className="active"></button>
           <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
@@ -70,7 +68,8 @@ function Home() {
           className="carousel-control-prev"
           type="button"
           data-bs-target="#demo"
-          data-bs-slide="prev">
+          data-bs-slide="prev"
+        >
           <span className="carousel-control-prev-icon"></span>
         </button>
 
@@ -78,7 +77,8 @@ function Home() {
           className="carousel-control-next"
           type="button"
           data-bs-target="#demo"
-          data-bs-slide="next">
+          data-bs-slide="next"
+        >
           <span className="carousel-control-next-icon"></span>
         </button>
       </div>
@@ -88,7 +88,6 @@ function Home() {
 
         <div className="container">
           <div className="row text-center">
-
             <div className="col-md-4 feature-box">
               <i className="bi bi-laptop"></i>
               <h5>Computer Education</h5>
@@ -124,7 +123,6 @@ function Home() {
               <h5>Career Support</h5>
               <p>Guidance for jobs and career development.</p>
             </div>
-
           </div>
         </div>
       </section>
