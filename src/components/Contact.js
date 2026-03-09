@@ -5,14 +5,9 @@ function Contact() {
   return (
     <div className="contact-page">
 
-       
-
       <div className="contact-banner" style={{ backgroundImage: "url('/pic/city.jpg')" }}>
         <h1>Contact Us</h1>
       </div>
-
-
-       
 
       <div className="contact-info container">
 
@@ -29,9 +24,6 @@ function Contact() {
           <p>✉ info@prnx.com</p>
         </div>
 
-
-         
-
         <div className="contact-map">
 
           <iframe
@@ -44,11 +36,8 @@ function Contact() {
             loading="lazy"></iframe>
 
         </div>
-
       </div>
 
-
-       
 
       <div className="contact-form container">
 

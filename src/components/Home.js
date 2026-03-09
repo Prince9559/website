@@ -7,8 +7,8 @@ function Home() {
         id="demo"
         className="carousel slide carousel-fade"
         data-bs-ride="carousel"
-        data-bs-interval="2000"
-      >
+        data-bs-interval="2000">
+            
         <div className="carousel-indicators">
           <button type="button" data-bs-target="#demo" data-bs-slide-to="0" className="active"></button>
           <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
@@ -68,8 +68,7 @@ function Home() {
           className="carousel-control-prev"
           type="button"
           data-bs-target="#demo"
-          data-bs-slide="prev"
-        >
+          data-bs-slide="prev">
           <span className="carousel-control-prev-icon"></span>
         </button>
 
@@ -77,8 +76,7 @@ function Home() {
           className="carousel-control-next"
           type="button"
           data-bs-target="#demo"
-          data-bs-slide="next"
-        >
+          data-bs-slide="next">
           <span className="carousel-control-next-icon"></span>
         </button>
       </div>
