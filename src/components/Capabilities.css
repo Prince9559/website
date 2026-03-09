@@ -1,0 +1,132 @@
+.capabilities-page {
+  width: 100%;
+  font-family: "Arial", sans-serif;
+  color: #222;
+  background-color: #f9f9f9; 
+}
+
+.capabilities-banner {
+  width: 100%;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 30px;
+  position: relative;
+}
+
+.capabilities-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5); 
+}
+
+.capabilities-banner h1 {
+  position: relative;
+  color: #fff;
+  font-size: 42px;
+  font-weight: bold;
+  text-shadow: 1px 1px 8px rgba(0,0,0,0.5);
+  margin: 0;
+  text-align: center;
+}
+
+.capabilities-content {
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.capability-box {
+  background-color: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.capability-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.capability-box h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  font-weight: 700;
+  color: #d11ba3; 
+}
+
+.capability-box p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  text-align: left;
+}
+
+@media (max-width: 1024px) {
+  .capabilities-content {
+    padding: 60px 15px;
+    gap: 40px;
+  }
+
+  .capability-box h2 {
+    font-size: 22px;
+  }
+
+  .capability-box p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .capabilities-banner {
+    height: 250px;
+    padding: 20px;
+  }
+
+  .capabilities-banner h1 {
+    font-size: 28px;
+  }
+
+  .capability-box {
+    padding: 20px 25px;
+  }
+
+  .capability-box h2 {
+    font-size: 20px;
+  }
+
+  .capability-box p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .capabilities-banner {
+    height: 200px;
+    padding: 15px;
+  }
+
+  .capabilities-banner h1 {
+    font-size: 20px;
+  }
+
+  .capability-box {
+    padding: 15px 20px;
+  }
+
+  .capability-box h2 {
+    font-size: 18px;
+  }
+
+  .capability-box p {
+    font-size: 13px;
+  }
+}

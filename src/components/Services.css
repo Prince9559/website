@@ -1,0 +1,84 @@
+.services-container {
+  width: 100%;
+  max-width: 100%;  
+  padding: 0;        
+  margin: 0;         
+  background-color: white;
+  color: black;
+}
+
+.services-title {
+  text-align: left;
+  font-size: 24px;
+  font-weight: bold;
+  padding: 15px 20px;   
+}
+
+.services-subtitle {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 20px;
+  padding: 0 20px;
+}
+
+.services-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.service-item {
+  border-bottom: 1px solid #ddd;
+  width: 100%;
+}
+
+.service-header {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 12px 20px;  
+}
+
+.service-icon {
+  color: #007bff;
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+.service-name {
+  flex: 1;
+  font-weight: 500;
+}
+
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+.service-header:hover .arrow {
+  transform: rotate(180deg);
+}
+
+.arrow.open {
+  transform: rotate(180deg);
+}
+
+.service-desc {
+  padding: 8px 20px 12px 50px;
+  font-size: 14px;
+  color: #555;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+@media (max-width: 576px) {
+  .products-grid {
+    grid-template-columns: 1fr; 
+  }
+}
+.a{
+      animation: fadeAnimation 2s infinite;
+  }
